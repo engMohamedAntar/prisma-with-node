@@ -1,0 +1,17 @@
+###
+GET http://localhost:3000/users
+###
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "name": "Bob",
+  "email": "bob@example.com"
+}
+###
+PATCH  http://localhost:3000/users/4
+Content-Type: application/json
+
+{
+  "name": "Bobbbb"
+}
